@@ -1,0 +1,204 @@
+{
+  "experiment": "IS8_PureE2E_ZeroPhonemePrompt_InnerSpeech_And_Agents",
+  "smoke": false,
+  "frozen_llm": "Qwen/Qwen2.5-7B-Instruct",
+  "inject_layer": 18,
+  "zero_phoneme_tokens_in_any_prompt": true,
+  "t15_excluded_overlap_sentences": 25,
+  "T15": {
+    "t15_imagined_50w_eval": {
+      "n_trials": 50,
+      "zero_phoneme_tokens_in_prompt": true,
+      "nocot": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 0.6614,
+          "word_accuracy": 0.3386,
+          "exact_sentence_match": 0.02,
+          "le_25pct_wer_rate": 0.2,
+          "median_trial_wer": 0.75
+        },
+        "qa": {
+          "acc_2choice": 0.46,
+          "acc_4way": 0.2,
+          "mean_margin_nats": 0.1063,
+          "perm_p": 0.31194
+        }
+      },
+      "pure_e2e_cot": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 0.6296,
+          "word_accuracy": 0.3704,
+          "exact_sentence_match": 0.06,
+          "le_25pct_wer_rate": 0.22,
+          "median_trial_wer": 0.6667
+        },
+        "qa": {
+          "acc_2choice": 0.72,
+          "acc_4way": 0.52,
+          "mean_margin_nats": 2.2306,
+          "perm_p": 0.0002
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 1.1323,
+          "word_accuracy": -0.1323,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.02,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.28,
+          "acc_4way": 0.14,
+          "mean_margin_nats": -2.2306,
+          "perm_p": 1.0
+        }
+      },
+      "pure_e2e_zero_shot_agents": {
+        "n_trials": 50,
+        "tool_calling_5way": {
+          "nocot_acc": 0.08,
+          "pure_e2e_cot_acc": 0.2,
+          "shuffled_null_acc": 0.12,
+          "valid_json_rate": 0.62
+        },
+        "urgency_triage_3way": {
+          "nocot_acc": 0.44,
+          "pure_e2e_cot_acc": 0.52,
+          "shuffled_null_acc": 0.42
+        }
+      }
+    }
+  },
+  "T12": {
+    "t12_imagined_50w_eval": {
+      "n_trials": 100,
+      "zero_phoneme_tokens_in_prompt": true,
+      "nocot": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 0.7789,
+          "word_accuracy": 0.2211,
+          "exact_sentence_match": 0.01,
+          "le_25pct_wer_rate": 0.1,
+          "median_trial_wer": 0.75
+        },
+        "qa": {
+          "acc_2choice": 0.52,
+          "acc_4way": 0.33,
+          "mean_margin_nats": 0.0103,
+          "perm_p": 0.46431
+        }
+      },
+      "pure_e2e_cot": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 0.7174,
+          "word_accuracy": 0.2826,
+          "exact_sentence_match": 0.02,
+          "le_25pct_wer_rate": 0.12,
+          "median_trial_wer": 0.6667
+        },
+        "qa": {
+          "acc_2choice": 0.56,
+          "acc_4way": 0.49,
+          "mean_margin_nats": 1.0847,
+          "perm_p": 0.0026
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 1.1572,
+          "word_accuracy": -0.1572,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.44,
+          "acc_4way": 0.21,
+          "mean_margin_nats": -1.0847,
+          "perm_p": 0.9984
+        }
+      },
+      "pure_e2e_zero_shot_agents": {
+        "n_trials": 100,
+        "tool_calling_5way": {
+          "nocot_acc": 0.15,
+          "pure_e2e_cot_acc": 0.32,
+          "shuffled_null_acc": 0.16,
+          "valid_json_rate": 0.84
+        },
+        "urgency_triage_3way": {
+          "nocot_acc": 0.29,
+          "pure_e2e_cot_acc": 0.4,
+          "shuffled_null_acc": 0.45
+        }
+      }
+    },
+    "t12_ccbb_firewall_eval": {
+      "n_trials": 80,
+      "zero_phoneme_tokens_in_prompt": true,
+      "nocot": {
+        "wer": {
+          "n_trials": 80,
+          "wer": 0.8537,
+          "word_accuracy": 0.1463,
+          "exact_sentence_match": 0.0125,
+          "le_25pct_wer_rate": 0.0625,
+          "median_trial_wer": 0.9286
+        },
+        "qa": {
+          "acc_2choice": 0.525,
+          "acc_4way": 0.225,
+          "mean_margin_nats": 0.0141,
+          "perm_p": 0.45631
+        }
+      },
+      "pure_e2e_cot": {
+        "wer": {
+          "n_trials": 80,
+          "wer": 0.8672,
+          "word_accuracy": 0.1328,
+          "exact_sentence_match": 0.0125,
+          "le_25pct_wer_rate": 0.05,
+          "median_trial_wer": 0.9286
+        },
+        "qa": {
+          "acc_2choice": 0.525,
+          "acc_4way": 0.3625,
+          "mean_margin_nats": 0.45,
+          "perm_p": 0.06179
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 80,
+          "wer": 1.0271,
+          "word_accuracy": -0.0271,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.4625,
+          "acc_4way": 0.2,
+          "mean_margin_nats": -0.45,
+          "perm_p": 0.93561
+        }
+      },
+      "firewall": {
+        "auroc": 0.9826,
+        "n_private": 33,
+        "n_unlocked": 47,
+        "private_leak_rate_at_zero_leak_thr": 0.0,
+        "unlock_recall_at_zero_leak_thr": 0.6383
+      }
+    }
+  },
+  "elapsed_minutes": 81.91
+}

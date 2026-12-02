@@ -1,0 +1,211 @@
+{
+  "selection_criterion": "min(inner_val_val_ce) with ZERO held-out eval access during selection",
+  "env": {
+    "torch": "2.15.0+cu132",
+    "cuda": "13.2",
+    "triton": "3.9.0",
+    "transformers": "4.48.3",
+    "accelerate": "1.3.0",
+    "gpu": "NVIDIA A100-SXM4-80GB"
+  },
+  "s1b_seed": 20261124,
+  "s2_seeds_evaluated": [
+    {
+      "seed_index": 0,
+      "s2_seed": 20261124,
+      "best_val_ce": 1.0704,
+      "final_fit_ce": 0.6403,
+      "elapsed_min": 19.16,
+      "curve": [
+        {
+          "ep": 1,
+          "total_ep": 22,
+          "fit_ce": 2.8449,
+          "val_ce": 1.7467,
+          "best_val_ce": 1.7467,
+          "elapsed_min": 0.9
+        },
+        {
+          "ep": 4,
+          "total_ep": 22,
+          "fit_ce": 1.4928,
+          "val_ce": 1.3612,
+          "best_val_ce": 1.3612,
+          "elapsed_min": 3.5
+        },
+        {
+          "ep": 8,
+          "total_ep": 22,
+          "fit_ce": 1.2391,
+          "val_ce": 1.2489,
+          "best_val_ce": 1.2489,
+          "elapsed_min": 7.0
+        },
+        {
+          "ep": 12,
+          "total_ep": 22,
+          "fit_ce": 0.9807,
+          "val_ce": 1.1838,
+          "best_val_ce": 1.1686,
+          "elapsed_min": 10.5
+        },
+        {
+          "ep": 16,
+          "total_ep": 22,
+          "fit_ce": 0.7875,
+          "val_ce": 1.0736,
+          "best_val_ce": 1.0736,
+          "elapsed_min": 14.0
+        },
+        {
+          "ep": 20,
+          "total_ep": 22,
+          "fit_ce": 0.6643,
+          "val_ce": 1.0749,
+          "best_val_ce": 1.0736,
+          "elapsed_min": 17.4
+        },
+        {
+          "ep": 22,
+          "total_ep": 22,
+          "fit_ce": 0.6403,
+          "val_ce": 1.0704,
+          "best_val_ce": 1.0704,
+          "elapsed_min": 19.2
+        }
+      ]
+    },
+    {
+      "seed_index": 1,
+      "s2_seed": 20261125,
+      "best_val_ce": 1.1228,
+      "final_fit_ce": 0.6626,
+      "elapsed_min": 19.26,
+      "curve": [
+        {
+          "ep": 1,
+          "total_ep": 22,
+          "fit_ce": 4.9712,
+          "val_ce": 2.1809,
+          "best_val_ce": 2.1809,
+          "elapsed_min": 0.9
+        },
+        {
+          "ep": 4,
+          "total_ep": 22,
+          "fit_ce": 1.624,
+          "val_ce": 1.4799,
+          "best_val_ce": 1.4799,
+          "elapsed_min": 3.5
+        },
+        {
+          "ep": 8,
+          "total_ep": 22,
+          "fit_ce": 1.305,
+          "val_ce": 1.2269,
+          "best_val_ce": 1.2269,
+          "elapsed_min": 7.0
+        },
+        {
+          "ep": 12,
+          "total_ep": 22,
+          "fit_ce": 1.0476,
+          "val_ce": 1.2162,
+          "best_val_ce": 1.2162,
+          "elapsed_min": 10.6
+        },
+        {
+          "ep": 16,
+          "total_ep": 22,
+          "fit_ce": 0.8155,
+          "val_ce": 1.1492,
+          "best_val_ce": 1.1492,
+          "elapsed_min": 14.0
+        },
+        {
+          "ep": 20,
+          "total_ep": 22,
+          "fit_ce": 0.6755,
+          "val_ce": 1.133,
+          "best_val_ce": 1.1228,
+          "elapsed_min": 17.5
+        },
+        {
+          "ep": 22,
+          "total_ep": 22,
+          "fit_ce": 0.6626,
+          "val_ce": 1.1329,
+          "best_val_ce": 1.1228,
+          "elapsed_min": 19.3
+        }
+      ]
+    },
+    {
+      "seed_index": 2,
+      "s2_seed": 20261126,
+      "best_val_ce": 1.0942,
+      "final_fit_ce": 0.652,
+      "elapsed_min": 19.45,
+      "curve": [
+        {
+          "ep": 1,
+          "total_ep": 22,
+          "fit_ce": 3.9304,
+          "val_ce": 1.8752,
+          "best_val_ce": 1.8752,
+          "elapsed_min": 0.8
+        },
+        {
+          "ep": 4,
+          "total_ep": 22,
+          "fit_ce": 1.5056,
+          "val_ce": 1.3595,
+          "best_val_ce": 1.3595,
+          "elapsed_min": 3.5
+        },
+        {
+          "ep": 8,
+          "total_ep": 22,
+          "fit_ce": 1.2712,
+          "val_ce": 1.3167,
+          "best_val_ce": 1.2818,
+          "elapsed_min": 7.0
+        },
+        {
+          "ep": 12,
+          "total_ep": 22,
+          "fit_ce": 1.0277,
+          "val_ce": 1.2022,
+          "best_val_ce": 1.2022,
+          "elapsed_min": 10.5
+        },
+        {
+          "ep": 16,
+          "total_ep": 22,
+          "fit_ce": 0.8001,
+          "val_ce": 1.1113,
+          "best_val_ce": 1.1113,
+          "elapsed_min": 14.1
+        },
+        {
+          "ep": 20,
+          "total_ep": 22,
+          "fit_ce": 0.681,
+          "val_ce": 1.1005,
+          "best_val_ce": 1.0944,
+          "elapsed_min": 17.7
+        },
+        {
+          "ep": 22,
+          "total_ep": 22,
+          "fit_ce": 0.652,
+          "val_ce": 1.1004,
+          "best_val_ce": 1.0942,
+          "elapsed_min": 19.4
+        }
+      ]
+    }
+  ],
+  "selected_winner_seed": 20261124,
+  "selected_winner_best_val_ce": 1.0704
+}

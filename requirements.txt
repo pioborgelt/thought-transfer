@@ -1,0 +1,12 @@
+torch>=2.15
+transformers==4.48.3
+accelerate
+h5py
+scipy
+numpy
+requests
+scikit-learn
+nltk
+g2p_en
+sentencepiece
+protobuf

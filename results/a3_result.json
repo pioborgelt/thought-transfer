@@ -1,0 +1,3183 @@
+{
+ "branch": "attention_film_2026_11_17",
+ "experiment": "A3_attended_vs_ignored_within_story_identification",
+ "data_usage_note": "Dritte Nutzung der 6 Laeufe perceived_multispeaker (attend-F, attend-M) auf UTS01-03 nach A1 und A2; Stummfilme nicht geladen; keine neuen OpenRouter-Aufrufe.",
+ "smoke": false,
+ "verdict": "Nur die verfolgte Geschichte ist lesbar",
+ "A3_verfolgt": 0.875,
+ "A3_verfolgt_hits": 84.0,
+ "A3_verfolgt_ci95_clopper_pearson": [
+  0.7918281115625381,
+  0.9337109042566769
+ ],
+ "A3_verfolgt_p_shift_10k": 9.999000099990002e-05,
+ "A3_verfolgt_p_binom": 2.076489044859958e-87,
+ "A3_verfolgt_mean_rank": 1.3333333333333333,
+ "A3_ignoriert": 0.052083333333333336,
+ "A3_ignoriert_hits": 5.0,
+ "A3_ignoriert_ci95_clopper_pearson": [
+  0.017125282440164924,
+  0.117371200046547
+ ],
+ "A3_ignoriert_p_shift_10k": 0.6853314668533147,
+ "A3_ignoriert_p_binom": 0.7235811233740442,
+ "A3_ignoriert_mean_rank": 7.75,
+ "inventory": {
+  "clean": true,
+  "tr_by_run": {
+   "MS_attend-F": 167,
+   "MS_attend-M": 167
+  }
+ },
+ "valid_20s_windows": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15
+ ],
+ "word_counts_20s": {
+  "0": {
+   "F": 41,
+   "M": 66
+  },
+  "1": {
+   "F": 44,
+   "M": 57
+  },
+  "2": {
+   "F": 48,
+   "M": 64
+  },
+  "3": {
+   "F": 65,
+   "M": 55
+  },
+  "4": {
+   "F": 43,
+   "M": 66
+  },
+  "5": {
+   "F": 44,
+   "M": 64
+  },
+  "6": {
+   "F": 31,
+   "M": 65
+  },
+  "7": {
+   "F": 60,
+   "M": 62
+  },
+  "8": {
+   "F": 42,
+   "M": 62
+  },
+  "9": {
+   "F": 44,
+   "M": 65
+  },
+  "10": {
+   "F": 47,
+   "M": 70
+  },
+  "11": {
+   "F": 55,
+   "M": 63
+  },
+  "12": {
+   "F": 39,
+   "M": 57
+  },
+  "13": {
+   "F": 30,
+   "M": 92
+  },
+  "14": {
+   "F": 41,
+   "M": 66
+  },
+  "15": {
+   "F": 39,
+   "M": 55
+  }
+ },
+ "valid_60s_windows": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ],
+ "word_counts_60s": {
+  "0": {
+   "F": 133,
+   "M": 187
+  },
+  "1": {
+   "F": 152,
+   "M": 185
+  },
+  "2": {
+   "F": 133,
+   "M": 189
+  },
+  "3": {
+   "F": 146,
+   "M": 198
+  },
+  "4": {
+   "F": 110,
+   "M": 215
+  }
+ },
+ "main_20s_l0": {
+  "n_windows_per_run": 16,
+  "sec_trs": 10,
+  "duration_s": 20,
+  "chance": 0.0625,
+  "chance_mean_rank": 8.5,
+  "P": {
+   "verfolgt": {
+    "n_decisions": 96,
+    "pooled_hits": 84.0,
+    "pooled_accuracy": 0.875,
+    "ci95_clopper_pearson": [
+     0.7918281115625381,
+     0.9337109042566769
+    ],
+    "mean_rank": 1.3333333333333333,
+    "median_rank": 1.0,
+    "chance_mean_rank": 8.5,
+    "binom_p_one_sided": 2.076489044859958e-87,
+    "shift_null": {
+     "n_draws": 10000,
+     "n_runs_shifted_independently": 6,
+     "nonzero_shifts_per_run": 15,
+     "p_one_sided_10k": 9.999000099990002e-05,
+     "p_one_sided_exact_all_shifts": 0.0,
+     "mean_null_acc": 0.008320833333333333,
+     "q95_null_acc": 0.020833333333333332,
+     "max_null_acc": 0.052083333333333336
+    },
+    "by_person": {
+     "UTS01": {
+      "n": 32,
+      "hits": 24.0,
+      "accuracy": 0.75,
+      "ci95_clopper_pearson": [
+       0.5659506250777575,
+       0.8853839948974178
+      ],
+      "mean_rank": 1.75,
+      "binom_p_one_sided": 8.094106554252899e-23,
+      "shift_null_p_exact": 0.0
+     },
+     "UTS02": {
+      "n": 32,
+      "hits": 30.0,
+      "accuracy": 0.9375,
+      "ci95_clopper_pearson": [
+       0.791930570104993,
+       0.9923392636535437
+      ],
+      "mean_rank": 1.125,
+      "binom_p_one_sided": 3.29376455836282e-34,
+      "shift_null_p_exact": 0.0
+     },
+     "UTS03": {
+      "n": 32,
+      "hits": 30.0,
+      "accuracy": 0.9375,
+      "ci95_clopper_pearson": [
+       0.791930570104993,
+       0.9923392636535437
+      ],
+      "mean_rank": 1.125,
+      "binom_p_one_sided": 3.29376455836282e-34,
+      "shift_null_p_exact": 0.0
+     }
+    },
+    "by_condition": {
+     "attend-F": {
+      "n": 48,
+      "hits": 40.0,
+      "accuracy": 0.8333333333333334,
+      "ci95_clopper_pearson": [
+       0.6977775864701197,
+       0.9251891396004126
+      ],
+      "mean_rank": 1.4583333333333333
+     },
+     "attend-M": {
+      "n": 48,
+      "hits": 44.0,
+      "accuracy": 0.9166666666666666,
+      "ci95_clopper_pearson": [
+       0.8001719858006193,
+       0.9768265048632399
+      ],
+      "mean_rank": 1.2083333333333333
+     }
+    },
+    "by_run": {
+     "UTS01_attend-F": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 10.0,
+      "accuracy": 0.625,
+      "mean_rank": 2.125
+     },
+     "UTS01_attend-M": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 14.0,
+      "accuracy": 0.875,
+      "mean_rank": 1.375
+     },
+     "UTS02_attend-F": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 15.0,
+      "accuracy": 0.9375,
+      "mean_rank": 1.0625
+     },
+     "UTS02_attend-M": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 15.0,
+      "accuracy": 0.9375,
+      "mean_rank": 1.1875
+     },
+     "UTS03_attend-F": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 15.0,
+      "accuracy": 0.9375,
+      "mean_rank": 1.1875
+     },
+     "UTS03_attend-M": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 15.0,
+      "accuracy": 0.9375,
+      "mean_rank": 1.0625
+     }
+    },
+    "three_listeners": {
+     "n": 32,
+     "hits": 32.0,
+     "accuracy": 1.0,
+     "ci95_clopper_pearson": [
+      0.8911188393206471,
+      1.0
+     ],
+     "mean_rank": 1.0,
+     "median_rank": 1.0,
+     "binom_p_one_sided": 2.938735877055719e-39,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 2,
+      "nonzero_shifts_per_run": 15,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.0,
+      "q95_null_acc": 0.0,
+      "max_null_acc": 0.0
+     }
+    }
+   },
+   "ignoriert": {
+    "n_decisions": 96,
+    "pooled_hits": 5.0,
+    "pooled_accuracy": 0.052083333333333336,
+    "ci95_clopper_pearson": [
+     0.017125282440164924,
+     0.117371200046547
+    ],
+    "mean_rank": 7.75,
+    "median_rank": 7.0,
+    "chance_mean_rank": 8.5,
+    "binom_p_one_sided": 0.7235811233740442,
+    "shift_null": {
+     "n_draws": 10000,
+     "n_runs_shifted_independently": 6,
+     "nonzero_shifts_per_run": 15,
+     "p_one_sided_10k": 0.6853314668533147,
+     "p_one_sided_exact_all_shifts": 0.6807871385459533,
+     "mean_null_acc": 0.06311875,
+     "q95_null_acc": 0.11458333333333333,
+     "max_null_acc": 0.1875
+    },
+    "by_person": {
+     "UTS01": {
+      "n": 32,
+      "hits": 2.0,
+      "accuracy": 0.0625,
+      "ci95_clopper_pearson": [
+       0.007660736346456455,
+       0.2080694298950213
+      ],
+      "mean_rank": 8.21875,
+      "binom_p_one_sided": 0.6027284693520655,
+      "shift_null_p_exact": 0.56
+     },
+     "UTS02": {
+      "n": 32,
+      "hits": 1.0,
+      "accuracy": 0.03125,
+      "ci95_clopper_pearson": [
+       0.0007908685979525615,
+       0.16217099418152486
+      ],
+      "mean_rank": 6.78125,
+      "binom_p_one_sided": 0.8732112136229996,
+      "shift_null_p_exact": 0.8133333333333334
+     },
+     "UTS03": {
+      "n": 32,
+      "hits": 2.0,
+      "accuracy": 0.0625,
+      "ci95_clopper_pearson": [
+       0.007660736346456455,
+       0.2080694298950213
+      ],
+      "mean_rank": 8.25,
+      "binom_p_one_sided": 0.6027284693520655,
+      "shift_null_p_exact": 0.5777777777777777
+     }
+    },
+    "by_condition": {
+     "attend-F": {
+      "n": 48,
+      "hits": 2.0,
+      "accuracy": 0.041666666666666664,
+      "ci95_clopper_pearson": [
+       0.0050864679300330305,
+       0.14254097320138043
+      ],
+      "mean_rank": 7.729166666666667
+     },
+     "attend-M": {
+      "n": 48,
+      "hits": 3.0,
+      "accuracy": 0.0625,
+      "ci95_clopper_pearson": [
+       0.013079244409552694,
+       0.17195993079057365
+      ],
+      "mean_rank": 7.770833333333333
+     }
+    },
+    "by_run": {
+     "UTS01_attend-F": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 1.0,
+      "accuracy": 0.0625,
+      "mean_rank": 8.6875
+     },
+     "UTS01_attend-M": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 1.0,
+      "accuracy": 0.0625,
+      "mean_rank": 7.75
+     },
+     "UTS02_attend-F": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 1.0,
+      "accuracy": 0.0625,
+      "mean_rank": 5.75
+     },
+     "UTS02_attend-M": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 0.0,
+      "accuracy": 0.0,
+      "mean_rank": 7.8125
+     },
+     "UTS03_attend-F": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 0.0,
+      "accuracy": 0.0,
+      "mean_rank": 8.75
+     },
+     "UTS03_attend-M": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 2.0,
+      "accuracy": 0.125,
+      "mean_rank": 7.75
+     }
+    },
+    "three_listeners": {
+     "n": 32,
+     "hits": 3.0,
+     "accuracy": 0.09375,
+     "ci95_clopper_pearson": [
+      0.019767180173284875,
+      0.2502269506838086
+     ],
+     "mean_rank": 6.875,
+     "median_rank": 6.5,
+     "binom_p_one_sided": 0.32322963360543366,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 2,
+      "nonzero_shifts_per_run": 15,
+      "p_one_sided_10k": 0.25147485251474855,
+      "p_one_sided_exact_all_shifts": 0.2577777777777778,
+      "mean_null_acc": 0.059303125,
+      "q95_null_acc": 0.15625,
+      "max_null_acc": 0.25
+     }
+    }
+   }
+  },
+  "D": {
+   "verfolgt": {
+    "n_decisions": 96,
+    "pooled_hits": 63.0,
+    "pooled_accuracy": 0.65625,
+    "ci95_clopper_pearson": [
+     0.5523416580417371,
+     0.750228355220873
+    ],
+    "mean_rank": 2.4375,
+    "median_rank": 1.0,
+    "chance_mean_rank": 8.5,
+    "binom_p_one_sided": 9.797335328787038e-52,
+    "shift_null": {
+     "n_draws": 10000,
+     "n_runs_shifted_independently": 6,
+     "nonzero_shifts_per_run": 15,
+     "p_one_sided_10k": 9.999000099990002e-05,
+     "p_one_sided_exact_all_shifts": 0.0,
+     "mean_null_acc": 0.02332708333333334,
+     "q95_null_acc": 0.052083333333333336,
+     "max_null_acc": 0.09375
+    },
+    "by_person": {
+     "UTS01": {
+      "n": 32,
+      "hits": 20.0,
+      "accuracy": 0.625,
+      "ci95_clopper_pearson": [
+       0.43692245509692684,
+       0.7889996835760176
+      ],
+      "mean_rank": 3.0,
+      "binom_p_one_sided": 8.948489303353573e-17,
+      "shift_null_p_exact": 0.0
+     },
+     "UTS02": {
+      "n": 32,
+      "hits": 20.0,
+      "accuracy": 0.625,
+      "ci95_clopper_pearson": [
+       0.43692245509692684,
+       0.7889996835760176
+      ],
+      "mean_rank": 2.8125,
+      "binom_p_one_sided": 8.948489303353573e-17,
+      "shift_null_p_exact": 0.0
+     },
+     "UTS03": {
+      "n": 32,
+      "hits": 23.0,
+      "accuracy": 0.71875,
+      "ci95_clopper_pearson": [
+       0.5325289003570657,
+       0.8625430967045054
+      ],
+      "mean_rank": 1.5,
+      "binom_p_one_sided": 3.249750863694753e-21,
+      "shift_null_p_exact": 0.0
+     }
+    },
+    "by_condition": {
+     "attend-F": {
+      "n": 48,
+      "hits": 26.0,
+      "accuracy": 0.5416666666666666,
+      "ci95_clopper_pearson": [
+       0.39172199759890813,
+       0.6862845779278315
+      ],
+      "mean_rank": 3.1666666666666665
+     },
+     "attend-M": {
+      "n": 48,
+      "hits": 37.0,
+      "accuracy": 0.7708333333333334,
+      "ci95_clopper_pearson": [
+       0.6268797526841399,
+       0.8796698331742221
+      ],
+      "mean_rank": 1.7083333333333333
+     }
+    },
+    "by_run": {
+     "UTS01_attend-F": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 9.0,
+      "accuracy": 0.5625,
+      "mean_rank": 4.125
+     },
+     "UTS01_attend-M": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 11.0,
+      "accuracy": 0.6875,
+      "mean_rank": 1.875
+     },
+     "UTS02_attend-F": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 6.0,
+      "accuracy": 0.375,
+      "mean_rank": 3.875
+     },
+     "UTS02_attend-M": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 14.0,
+      "accuracy": 0.875,
+      "mean_rank": 1.75
+     },
+     "UTS03_attend-F": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 11.0,
+      "accuracy": 0.6875,
+      "mean_rank": 1.5
+     },
+     "UTS03_attend-M": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 12.0,
+      "accuracy": 0.75,
+      "mean_rank": 1.5
+     }
+    },
+    "three_listeners": {
+     "n": 32,
+     "hits": 26.0,
+     "accuracy": 0.8125,
+     "ci95_clopper_pearson": [
+      0.6356076901359105,
+      0.9279238345415064
+     ],
+     "mean_rank": 1.90625,
+     "median_rank": 1.0,
+     "binom_p_one_sided": 3.078869637554626e-26,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 2,
+      "nonzero_shifts_per_run": 15,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.012659375,
+      "q95_null_acc": 0.03125,
+      "max_null_acc": 0.0625
+     }
+    }
+   },
+   "ignoriert": {
+    "n_decisions": 96,
+    "pooled_hits": 7.0,
+    "pooled_accuracy": 0.07291666666666667,
+    "ci95_clopper_pearson": [
+     0.029817842321782195,
+     0.14447970722568315
+    ],
+    "mean_rank": 8.916666666666666,
+    "median_rank": 8.5,
+    "chance_mean_rank": 8.5,
+    "binom_p_one_sided": 0.39364146050304427,
+    "shift_null": {
+     "n_draws": 10000,
+     "n_runs_shifted_independently": 6,
+     "nonzero_shifts_per_run": 15,
+     "p_one_sided_10k": 0.38576142385761425,
+     "p_one_sided_exact_all_shifts": 0.3831250699588477,
+     "mean_null_acc": 0.06182291666666667,
+     "q95_null_acc": 0.10416666666666667,
+     "max_null_acc": 0.16666666666666666
+    },
+    "by_person": {
+     "UTS01": {
+      "n": 32,
+      "hits": 2.0,
+      "accuracy": 0.0625,
+      "ci95_clopper_pearson": [
+       0.007660736346456455,
+       0.2080694298950213
+      ],
+      "mean_rank": 9.03125,
+      "binom_p_one_sided": 0.6027284693520655,
+      "shift_null_p_exact": 0.4711111111111111
+     },
+     "UTS02": {
+      "n": 32,
+      "hits": 3.0,
+      "accuracy": 0.09375,
+      "ci95_clopper_pearson": [
+       0.019767180173284875,
+       0.2502269506838086
+      ],
+      "mean_rank": 8.75,
+      "binom_p_one_sided": 0.32322963360543366,
+      "shift_null_p_exact": 0.3155555555555556
+     },
+     "UTS03": {
+      "n": 32,
+      "hits": 2.0,
+      "accuracy": 0.0625,
+      "ci95_clopper_pearson": [
+       0.007660736346456455,
+       0.2080694298950213
+      ],
+      "mean_rank": 8.96875,
+      "binom_p_one_sided": 0.6027284693520655,
+      "shift_null_p_exact": 0.6044444444444443
+     }
+    },
+    "by_condition": {
+     "attend-F": {
+      "n": 48,
+      "hits": 7.0,
+      "accuracy": 0.14583333333333334,
+      "ci95_clopper_pearson": [
+       0.060704469366636926,
+       0.2776383400220366
+      ],
+      "mean_rank": 7.6875
+     },
+     "attend-M": {
+      "n": 48,
+      "hits": 0.0,
+      "accuracy": 0.0,
+      "ci95_clopper_pearson": [
+       0.0,
+       0.07397278534728713
+      ],
+      "mean_rank": 10.145833333333334
+     }
+    },
+    "by_run": {
+     "UTS01_attend-F": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 2.0,
+      "accuracy": 0.125,
+      "mean_rank": 7.8125
+     },
+     "UTS01_attend-M": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 0.0,
+      "accuracy": 0.0,
+      "mean_rank": 10.25
+     },
+     "UTS02_attend-F": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 3.0,
+      "accuracy": 0.1875,
+      "mean_rank": 7.0
+     },
+     "UTS02_attend-M": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 0.0,
+      "accuracy": 0.0,
+      "mean_rank": 10.5
+     },
+     "UTS03_attend-F": {
+      "story_tested": "M",
+      "n": 16,
+      "hits": 2.0,
+      "accuracy": 0.125,
+      "mean_rank": 8.25
+     },
+     "UTS03_attend-M": {
+      "story_tested": "F",
+      "n": 16,
+      "hits": 0.0,
+      "accuracy": 0.0,
+      "mean_rank": 9.6875
+     }
+    },
+    "three_listeners": {
+     "n": 32,
+     "hits": 1.0,
+     "accuracy": 0.03125,
+     "ci95_clopper_pearson": [
+      0.0007908685979525615,
+      0.16217099418152486
+     ],
+     "mean_rank": 9.125,
+     "median_rank": 9.0,
+     "binom_p_one_sided": 0.8732112136229996,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 2,
+      "nonzero_shifts_per_run": 15,
+      "p_one_sided_10k": 0.9129087091290871,
+      "p_one_sided_exact_all_shifts": 0.911111111111111,
+      "mean_null_acc": 0.064725,
+      "q95_null_acc": 0.125,
+      "max_null_acc": 0.15625
+     }
+    }
+   }
+  }
+ },
+ "secondary_60s_by_level": {
+  "l0": {
+   "n_windows_per_run": 5,
+   "sec_trs": 30,
+   "duration_s": 60,
+   "chance": 0.2,
+   "chance_mean_rank": 3.0,
+   "P": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 30.0,
+     "pooled_accuracy": 1.0,
+     "ci95_clopper_pearson": [
+      0.8842966917779722,
+      1.0
+     ],
+     "mean_rank": 1.0,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 1.0737418240000018e-21,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.0,
+      "q95_null_acc": 0.0,
+      "max_null_acc": 0.0
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 10.0,
+       "accuracy": 1.0,
+       "ci95_clopper_pearson": [
+        0.6915028921812392,
+        1.0
+       ],
+       "mean_rank": 1.0,
+       "binom_p_one_sided": 1.0240000000000006e-07,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 10.0,
+       "accuracy": 1.0,
+       "ci95_clopper_pearson": [
+        0.6915028921812392,
+        1.0
+       ],
+       "mean_rank": 1.0,
+       "binom_p_one_sided": 1.0240000000000006e-07,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 10.0,
+       "accuracy": 1.0,
+       "ci95_clopper_pearson": [
+        0.6915028921812392,
+        1.0
+       ],
+       "mean_rank": 1.0,
+       "binom_p_one_sided": 1.0240000000000006e-07,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 15.0,
+       "accuracy": 1.0,
+       "ci95_clopper_pearson": [
+        0.7819806390894659,
+        1.0
+       ],
+       "mean_rank": 1.0
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 15.0,
+       "accuracy": 1.0,
+       "ci95_clopper_pearson": [
+        0.7819806390894659,
+        1.0
+       ],
+       "mean_rank": 1.0
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 10.0,
+      "accuracy": 1.0,
+      "ci95_clopper_pearson": [
+       0.6915028921812392,
+       1.0
+      ],
+      "mean_rank": 1.0,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 1.0240000000000006e-07,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.0,
+       "q95_null_acc": 0.0,
+       "max_null_acc": 0.0
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 6.0,
+     "pooled_accuracy": 0.2,
+     "ci95_clopper_pearson": [
+      0.07713551200106555,
+      0.38566651099659577
+     ],
+     "mean_rank": 3.1333333333333333,
+     "median_rank": 3.5,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.5724875624096797,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.5772422757724227,
+      "p_one_sided_exact_all_shifts": 0.58740234375,
+      "mean_null_acc": 0.19882666666666665,
+      "q95_null_acc": 0.3,
+      "max_null_acc": 0.43333333333333335
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.3,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.6875
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 3.0,
+       "accuracy": 0.3,
+       "ci95_clopper_pearson": [
+        0.0667395111777345,
+        0.6524528500600013
+       ],
+       "mean_rank": 2.8,
+       "binom_p_one_sided": 0.3222004736000002,
+       "shift_null_p_exact": 0.25
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 1.0,
+       "accuracy": 0.1,
+       "ci95_clopper_pearson": [
+        0.0025285785444617804,
+        0.4450161170282012
+       ],
+       "mean_rank": 3.3,
+       "binom_p_one_sided": 0.8926258176000005,
+       "shift_null_p_exact": 0.9375
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 4.0,
+       "accuracy": 0.26666666666666666,
+       "ci95_clopper_pearson": [
+        0.07787154629104362,
+        0.5510032410369725
+       ],
+       "mean_rank": 2.7333333333333334
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 2.0,
+       "accuracy": 0.13333333333333333,
+       "ci95_clopper_pearson": [
+        0.016575913440083613,
+        0.4046026966033738
+       ],
+       "mean_rank": 3.533333333333333
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.0
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.6
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.2
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.4
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.6
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 1.0,
+      "accuracy": 0.1,
+      "ci95_clopper_pearson": [
+       0.0025285785444617804,
+       0.4450161170282012
+      ],
+      "mean_rank": 3.2,
+      "median_rank": 3.5,
+      "binom_p_one_sided": 0.8926258176000005,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 0.9379062093790621,
+       "p_one_sided_exact_all_shifts": 0.9375,
+       "mean_null_acc": 0.22343000000000002,
+       "q95_null_acc": 0.5,
+       "max_null_acc": 0.5
+      }
+     }
+    }
+   },
+   "D": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 19.0,
+     "pooled_accuracy": 0.6333333333333333,
+     "ci95_clopper_pearson": [
+      0.4385598490119572,
+      0.8007013749879575
+     ],
+     "mean_rank": 1.5333333333333334,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 2.843247253379576e-07,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.09208666666666666,
+      "q95_null_acc": 0.16666666666666666,
+      "max_null_acc": 0.2
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 5.0,
+       "accuracy": 0.5,
+       "ci95_clopper_pearson": [
+        0.18708602844739863,
+        0.8129139715526015
+       ],
+       "mean_rank": 1.8,
+       "binom_p_one_sided": 0.03279349760000001,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 5.0,
+       "accuracy": 0.5,
+       "ci95_clopper_pearson": [
+        0.18708602844739863,
+        0.8129139715526015
+       ],
+       "mean_rank": 1.7,
+       "binom_p_one_sided": 0.03279349760000001,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 9.0,
+       "accuracy": 0.9,
+       "ci95_clopper_pearson": [
+        0.5549838829718046,
+        0.9974714214555382
+       ],
+       "mean_rank": 1.1,
+       "binom_p_one_sided": 4.198400000000002e-06,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 8.0,
+       "accuracy": 0.5333333333333333,
+       "ci95_clopper_pearson": [
+        0.26586134727739663,
+        0.7873332704806928
+       ],
+       "mean_rank": 1.8
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 11.0,
+       "accuracy": 0.7333333333333333,
+       "ci95_clopper_pearson": [
+        0.44899675896302904,
+        0.9221284537089576
+       ],
+       "mean_rank": 1.2666666666666666
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.2
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.4
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 2.2
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 8.0,
+      "accuracy": 0.8,
+      "ci95_clopper_pearson": [
+       0.4439045376923584,
+       0.9747892736731665
+      ],
+      "mean_rank": 1.2,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 7.792640000000005e-05,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.0499,
+       "q95_null_acc": 0.2,
+       "max_null_acc": 0.2
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 4.0,
+     "pooled_accuracy": 0.13333333333333333,
+     "ci95_clopper_pearson": [
+      0.037553496338363315,
+      0.3072183502761173
+     ],
+     "mean_rank": 3.3,
+     "median_rank": 3.5,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.8772891936058382,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.9681031896810319,
+      "p_one_sided_exact_all_shifts": 0.96630859375,
+      "mean_null_acc": 0.21673333333333336,
+      "q95_null_acc": 0.3,
+      "max_null_acc": 0.4
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "ci95_clopper_pearson": [
+        0.0,
+        0.3084971078187638
+       ],
+       "mean_rank": 3.6,
+       "binom_p_one_sided": 1.0,
+       "shift_null_p_exact": 1.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 3.0,
+       "accuracy": 0.3,
+       "ci95_clopper_pearson": [
+        0.0667395111777345,
+        0.6524528500600013
+       ],
+       "mean_rank": 2.8,
+       "binom_p_one_sided": 0.3222004736000002,
+       "shift_null_p_exact": 0.125
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 1.0,
+       "accuracy": 0.1,
+       "ci95_clopper_pearson": [
+        0.0025285785444617804,
+        0.4450161170282012
+       ],
+       "mean_rank": 3.5,
+       "binom_p_one_sided": 0.8926258176000005,
+       "shift_null_p_exact": 0.9375
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 4.0,
+       "accuracy": 0.26666666666666666,
+       "ci95_clopper_pearson": [
+        0.07787154629104362,
+        0.5510032410369725
+       ],
+       "mean_rank": 2.6
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "ci95_clopper_pearson": [
+        0.0,
+        0.21801936091053398
+       ],
+       "mean_rank": 4.0
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.2
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 4.0
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.0
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.6
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 2.6
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 4.4
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 1.0,
+      "accuracy": 0.1,
+      "ci95_clopper_pearson": [
+       0.0025285785444617804,
+       0.4450161170282012
+      ],
+      "mean_rank": 3.2,
+      "median_rank": 3.5,
+      "binom_p_one_sided": 0.8926258176000005,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 1.0,
+       "p_one_sided_exact_all_shifts": 1.0,
+       "mean_null_acc": 0.22417000000000004,
+       "q95_null_acc": 0.3,
+       "max_null_acc": 0.3
+      }
+     }
+    }
+   }
+  },
+  "Ab3": {
+   "n_windows_per_run": 5,
+   "sec_trs": 30,
+   "duration_s": 60,
+   "chance": 0.2,
+   "chance_mean_rank": 3.0,
+   "P": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 24.0,
+     "pooled_accuracy": 0.8,
+     "ci95_clopper_pearson": [
+      0.6143334890033925,
+      0.9228644879989276
+     ],
+     "mean_rank": 1.2666666666666666,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 2.7759567044398333e-12,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.050233333333333324,
+      "q95_null_acc": 0.1,
+      "max_null_acc": 0.2
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 8.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.4439045376923584,
+        0.9747892736731665
+       ],
+       "mean_rank": 1.3,
+       "binom_p_one_sided": 7.792640000000005e-05,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 8.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.4439045376923584,
+        0.9747892736731665
+       ],
+       "mean_rank": 1.3,
+       "binom_p_one_sided": 7.792640000000005e-05,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 8.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.4439045376923584,
+        0.9747892736731665
+       ],
+       "mean_rank": 1.2,
+       "binom_p_one_sided": 7.792640000000005e-05,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 12.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.5191088661931469,
+        0.956687994894164
+       ],
+       "mean_rank": 1.2666666666666666
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 12.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.5191088661931469,
+        0.956687994894164
+       ],
+       "mean_rank": 1.2666666666666666
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.4
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.4
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 9.0,
+      "accuracy": 0.9,
+      "ci95_clopper_pearson": [
+       0.5549838829718046,
+       0.9974714214555382
+      ],
+      "mean_rank": 1.1,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 4.198400000000002e-06,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.025419999999999998,
+       "q95_null_acc": 0.1,
+       "max_null_acc": 0.1
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 7.0,
+     "pooled_accuracy": 0.23333333333333334,
+     "ci95_clopper_pearson": [
+      0.09933786495801966,
+      0.4228365229782065
+     ],
+     "mean_rank": 2.9,
+     "median_rank": 3.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.39303008027426023,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.34796520347965204,
+      "p_one_sided_exact_all_shifts": 0.353515625,
+      "mean_null_acc": 0.1906666666666667,
+      "q95_null_acc": 0.3,
+      "max_null_acc": 0.43333333333333335
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 1.0,
+       "accuracy": 0.1,
+       "ci95_clopper_pearson": [
+        0.0025285785444617804,
+        0.4450161170282012
+       ],
+       "mean_rank": 2.9,
+       "binom_p_one_sided": 0.8926258176000005,
+       "shift_null_p_exact": 0.9375
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 3.0,
+       "accuracy": 0.3,
+       "ci95_clopper_pearson": [
+        0.0667395111777345,
+        0.6524528500600013
+       ],
+       "mean_rank": 2.9,
+       "binom_p_one_sided": 0.3222004736000002,
+       "shift_null_p_exact": 0.25
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 3.0,
+       "accuracy": 0.3,
+       "ci95_clopper_pearson": [
+        0.0667395111777345,
+        0.6524528500600013
+       ],
+       "mean_rank": 2.9,
+       "binom_p_one_sided": 0.3222004736000002,
+       "shift_null_p_exact": 0.3125
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 4.0,
+       "accuracy": 0.26666666666666666,
+       "ci95_clopper_pearson": [
+        0.07787154629104362,
+        0.5510032410369725
+       ],
+       "mean_rank": 2.8
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 3.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.04331200510583659,
+        0.48089113380685444
+       ],
+       "mean_rank": 3.0
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 2.6
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.2
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.6
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.2
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.2
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.6
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 2.0,
+      "accuracy": 0.2,
+      "ci95_clopper_pearson": [
+       0.025210726326833376,
+       0.5560954623076466
+      ],
+      "mean_rank": 3.0,
+      "median_rank": 3.0,
+      "binom_p_one_sided": 0.6241903616000004,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 0.6243375662433757,
+       "p_one_sided_exact_all_shifts": 0.625,
+       "mean_null_acc": 0.19958,
+       "q95_null_acc": 0.5,
+       "max_null_acc": 0.5
+      }
+     }
+    }
+   },
+   "D": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 19.0,
+     "pooled_accuracy": 0.6333333333333333,
+     "ci95_clopper_pearson": [
+      0.4385598490119572,
+      0.8007013749879575
+     ],
+     "mean_rank": 1.7,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 2.843247253379576e-07,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.09212333333333333,
+      "q95_null_acc": 0.2,
+      "max_null_acc": 0.26666666666666666
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 4.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.12155225811982728,
+        0.7376219233930565
+       ],
+       "mean_rank": 2.2,
+       "binom_p_one_sided": 0.12087388160000007,
+       "shift_null_p_exact": 0.0625
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 7.0,
+       "accuracy": 0.7,
+       "ci95_clopper_pearson": [
+        0.3475471499400028,
+        0.9332604888222651
+       ],
+       "mean_rank": 1.4,
+       "binom_p_one_sided": 0.0008643584000000004,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 8.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.4439045376923584,
+        0.9747892736731665
+       ],
+       "mean_rank": 1.5,
+       "binom_p_one_sided": 7.792640000000005e-05,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 9.0,
+       "accuracy": 0.6,
+       "ci95_clopper_pearson": [
+        0.3228697662062816,
+        0.8366356761404878
+       ],
+       "mean_rank": 1.8666666666666667
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 10.0,
+       "accuracy": 0.6666666666666666,
+       "ci95_clopper_pearson": [
+        0.38380373254115396,
+        0.88175889663312
+       ],
+       "mean_rank": 1.5333333333333334
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.0
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.4
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.6
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.0
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 7.0,
+      "accuracy": 0.7,
+      "ci95_clopper_pearson": [
+       0.3475471499400028,
+       0.9332604888222651
+      ],
+      "mean_rank": 1.4,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 0.0008643584000000004,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.07509999999999999,
+       "q95_null_acc": 0.2,
+       "max_null_acc": 0.2
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 5.0,
+     "pooled_accuracy": 0.16666666666666666,
+     "ci95_clopper_pearson": [
+      0.056421696468071436,
+      0.34721169883413516
+     ],
+     "mean_rank": 2.8666666666666667,
+     "median_rank": 3.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.7447667452596823,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.8974102589741025,
+      "p_one_sided_exact_all_shifts": 0.89453125,
+      "mean_null_acc": 0.20863,
+      "q95_null_acc": 0.3,
+      "max_null_acc": 0.36666666666666664
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 2.4,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.625
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.0,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.625
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 1.0,
+       "accuracy": 0.1,
+       "ci95_clopper_pearson": [
+        0.0025285785444617804,
+        0.4450161170282012
+       ],
+       "mean_rank": 3.2,
+       "binom_p_one_sided": 0.8926258176000005,
+       "shift_null_p_exact": 1.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 5.0,
+       "accuracy": 0.3333333333333333,
+       "ci95_clopper_pearson": [
+        0.11824110336688076,
+        0.616196267458847
+       ],
+       "mean_rank": 2.6
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "ci95_clopper_pearson": [
+        0.0,
+        0.21801936091053398
+       ],
+       "mean_rank": 3.1333333333333333
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.2
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 2.6
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.6
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.4
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.4
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 3.0,
+      "accuracy": 0.3,
+      "ci95_clopper_pearson": [
+       0.0667395111777345,
+       0.6524528500600013
+      ],
+      "mean_rank": 2.8,
+      "median_rank": 3.0,
+      "binom_p_one_sided": 0.3222004736000002,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 0.24987501249875013,
+       "p_one_sided_exact_all_shifts": 0.25,
+       "mean_null_acc": 0.17442000000000002,
+       "q95_null_acc": 0.4,
+       "max_null_acc": 0.4
+      }
+     }
+    }
+   }
+  },
+  "Bb3": {
+   "n_windows_per_run": 5,
+   "sec_trs": 30,
+   "duration_s": 60,
+   "chance": 0.2,
+   "chance_mean_rank": 3.0,
+   "P": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 16.0,
+     "pooled_accuracy": 0.5333333333333333,
+     "ci95_clopper_pearson": [
+      0.3432552381607339,
+      0.716581920816451
+     ],
+     "mean_rank": 1.5666666666666667,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 5.2387287118439604e-05,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.11729333333333333,
+      "q95_null_acc": 0.2,
+      "max_null_acc": 0.23333333333333334
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 4.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.12155225811982728,
+        0.7376219233930565
+       ],
+       "mean_rank": 1.7,
+       "binom_p_one_sided": 0.12087388160000007,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 5.0,
+       "accuracy": 0.5,
+       "ci95_clopper_pearson": [
+        0.18708602844739863,
+        0.8129139715526015
+       ],
+       "mean_rank": 1.7,
+       "binom_p_one_sided": 0.03279349760000001,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 7.0,
+       "accuracy": 0.7,
+       "ci95_clopper_pearson": [
+        0.3475471499400028,
+        0.9332604888222651
+       ],
+       "mean_rank": 1.3,
+       "binom_p_one_sided": 0.0008643584000000004,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 8.0,
+       "accuracy": 0.5333333333333333,
+       "ci95_clopper_pearson": [
+        0.26586134727739663,
+        0.7873332704806928
+       ],
+       "mean_rank": 1.6666666666666667
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 8.0,
+       "accuracy": 0.5333333333333333,
+       "ci95_clopper_pearson": [
+        0.26586134727739663,
+        0.7873332704806928
+       ],
+       "mean_rank": 1.4666666666666666
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 1.8
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 1.6
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.8
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 1.6
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.4
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 7.0,
+      "accuracy": 0.7,
+      "ci95_clopper_pearson": [
+       0.3475471499400028,
+       0.9332604888222651
+      ],
+      "mean_rank": 1.4,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 0.0008643584000000004,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.07479,
+       "q95_null_acc": 0.2,
+       "max_null_acc": 0.2
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 12.0,
+     "pooled_accuracy": 0.4,
+     "ci95_clopper_pearson": [
+      0.22655764882859342,
+      0.5939650699481691
+     ],
+     "mean_rank": 2.7333333333333334,
+     "median_rank": 3.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.0094931221747225,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.14917666666666668,
+      "q95_null_acc": 0.26666666666666666,
+      "max_null_acc": 0.3333333333333333
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 4.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.12155225811982728,
+        0.7376219233930565
+       ],
+       "mean_rank": 2.9,
+       "binom_p_one_sided": 0.12087388160000007,
+       "shift_null_p_exact": 0.125
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 4.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.12155225811982728,
+        0.7376219233930565
+       ],
+       "mean_rank": 2.9,
+       "binom_p_one_sided": 0.12087388160000007,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 4.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.12155225811982728,
+        0.7376219233930565
+       ],
+       "mean_rank": 2.4,
+       "binom_p_one_sided": 0.12087388160000007,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 9.0,
+       "accuracy": 0.6,
+       "ci95_clopper_pearson": [
+        0.3228697662062816,
+        0.8366356761404878
+       ],
+       "mean_rank": 2.2666666666666666
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 3.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.04331200510583659,
+        0.48089113380685444
+       ],
+       "mean_rank": 3.2
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.6
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.2
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.4
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.4
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.8
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.0
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 4.0,
+      "accuracy": 0.4,
+      "ci95_clopper_pearson": [
+       0.12155225811982728,
+       0.7376219233930565
+      ],
+      "mean_rank": 2.6,
+      "median_rank": 3.0,
+      "binom_p_one_sided": 0.12087388160000007,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 0.12518748125187482,
+       "p_one_sided_exact_all_shifts": 0.125,
+       "mean_null_acc": 0.14849,
+       "q95_null_acc": 0.4,
+       "max_null_acc": 0.4
+      }
+     }
+    }
+   },
+   "D": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 24.0,
+     "pooled_accuracy": 0.8,
+     "ci95_clopper_pearson": [
+      0.6143334890033925,
+      0.9228644879989276
+     ],
+     "mean_rank": 1.3333333333333333,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 2.7759567044398333e-12,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.04994666666666667,
+      "q95_null_acc": 0.1,
+      "max_null_acc": 0.13333333333333333
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 8.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.4439045376923584,
+        0.9747892736731665
+       ],
+       "mean_rank": 1.3,
+       "binom_p_one_sided": 7.792640000000005e-05,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 7.0,
+       "accuracy": 0.7,
+       "ci95_clopper_pearson": [
+        0.3475471499400028,
+        0.9332604888222651
+       ],
+       "mean_rank": 1.5,
+       "binom_p_one_sided": 0.0008643584000000004,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 9.0,
+       "accuracy": 0.9,
+       "ci95_clopper_pearson": [
+        0.5549838829718046,
+        0.9974714214555382
+       ],
+       "mean_rank": 1.2,
+       "binom_p_one_sided": 4.198400000000002e-06,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 11.0,
+       "accuracy": 0.7333333333333333,
+       "ci95_clopper_pearson": [
+        0.44899675896302904,
+        0.9221284537089576
+       ],
+       "mean_rank": 1.4
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 13.0,
+       "accuracy": 0.8666666666666667,
+       "ci95_clopper_pearson": [
+        0.5953973033966278,
+        0.9834240865599164
+       ],
+       "mean_rank": 1.2666666666666666
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.6
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.6
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.4
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.4
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 8.0,
+      "accuracy": 0.8,
+      "ci95_clopper_pearson": [
+       0.4439045376923584,
+       0.9747892736731665
+      ],
+      "mean_rank": 1.3,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 7.792640000000005e-05,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.050519999999999995,
+       "q95_null_acc": 0.2,
+       "max_null_acc": 0.2
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 6.0,
+     "pooled_accuracy": 0.2,
+     "ci95_clopper_pearson": [
+      0.07713551200106555,
+      0.38566651099659577
+     ],
+     "mean_rank": 3.2,
+     "median_rank": 3.5,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.5724875624096797,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.6016398360163984,
+      "p_one_sided_exact_all_shifts": 0.596923828125,
+      "mean_null_acc": 0.20082666666666665,
+      "q95_null_acc": 0.3,
+      "max_null_acc": 0.4
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.1,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.6875
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.1,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.6875
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.4,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.625
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 6.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.16336432385951338,
+        0.6771302337937193
+       ],
+       "mean_rank": 2.6666666666666665
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "ci95_clopper_pearson": [
+        0.0,
+        0.21801936091053398
+       ],
+       "mean_rank": 3.7333333333333334
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.4
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.8
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.4
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.8
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 3.2
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.6
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 1.0,
+      "accuracy": 0.1,
+      "ci95_clopper_pearson": [
+       0.0025285785444617804,
+       0.4450161170282012
+      ],
+      "mean_rank": 3.4,
+      "median_rank": 3.5,
+      "binom_p_one_sided": 0.8926258176000005,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 1.0,
+       "p_one_sided_exact_all_shifts": 1.0,
+       "mean_null_acc": 0.22443000000000002,
+       "q95_null_acc": 0.4,
+       "max_null_acc": 0.4
+      }
+     }
+    }
+   }
+  },
+  "Db3": {
+   "n_windows_per_run": 5,
+   "sec_trs": 30,
+   "duration_s": 60,
+   "chance": 0.2,
+   "chance_mean_rank": 3.0,
+   "P": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 21.0,
+     "pooled_accuracy": 0.7,
+     "ci95_clopper_pearson": [
+      0.5060409585374459,
+      0.8526548152452929
+     ],
+     "mean_rank": 1.8666666666666667,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 4.477557824115586e-09,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.07544333333333333,
+      "q95_null_acc": 0.13333333333333333,
+      "max_null_acc": 0.16666666666666666
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 6.0,
+       "accuracy": 0.6,
+       "ci95_clopper_pearson": [
+        0.26237807660694523,
+        0.8784477418801719
+       ],
+       "mean_rank": 2.3,
+       "binom_p_one_sided": 0.006369382400000003,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 8.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.4439045376923584,
+        0.9747892736731665
+       ],
+       "mean_rank": 1.5,
+       "binom_p_one_sided": 7.792640000000005e-05,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 7.0,
+       "accuracy": 0.7,
+       "ci95_clopper_pearson": [
+        0.3475471499400028,
+        0.9332604888222651
+       ],
+       "mean_rank": 1.8,
+       "binom_p_one_sided": 0.0008643584000000004,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 12.0,
+       "accuracy": 0.8,
+       "ci95_clopper_pearson": [
+        0.5191088661931469,
+        0.956687994894164
+       ],
+       "mean_rank": 1.4666666666666666
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 9.0,
+       "accuracy": 0.6,
+       "ci95_clopper_pearson": [
+        0.3228697662062816,
+        0.8366356761404878
+       ],
+       "mean_rank": 2.2666666666666666
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.0
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.6
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 5.0,
+       "accuracy": 1.0,
+       "mean_rank": 1.0
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.0
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.4
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 2.2
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 8.0,
+      "accuracy": 0.8,
+      "ci95_clopper_pearson": [
+       0.4439045376923584,
+       0.9747892736731665
+      ],
+      "mean_rank": 1.7,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 7.792640000000005e-05,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.051059999999999994,
+       "q95_null_acc": 0.2,
+       "max_null_acc": 0.2
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 4.0,
+     "pooled_accuracy": 0.13333333333333333,
+     "ci95_clopper_pearson": [
+      0.037553496338363315,
+      0.3072183502761173
+     ],
+     "mean_rank": 3.066666666666667,
+     "median_rank": 3.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.8772891936058382,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.94000599940006,
+      "p_one_sided_exact_all_shifts": 0.93896484375,
+      "mean_null_acc": 0.21674000000000002,
+      "q95_null_acc": 0.3333333333333333,
+      "max_null_acc": 0.4
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 1.0,
+       "accuracy": 0.1,
+       "ci95_clopper_pearson": [
+        0.0025285785444617804,
+        0.4450161170282012
+       ],
+       "mean_rank": 3.4,
+       "binom_p_one_sided": 0.8926258176000005,
+       "shift_null_p_exact": 0.9375
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 1.0,
+       "accuracy": 0.1,
+       "ci95_clopper_pearson": [
+        0.0025285785444617804,
+        0.4450161170282012
+       ],
+       "mean_rank": 3.1,
+       "binom_p_one_sided": 0.8926258176000005,
+       "shift_null_p_exact": 1.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 2.7,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.6875
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 3.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.04331200510583659,
+        0.48089113380685444
+       ],
+       "mean_rank": 2.7333333333333334
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 1.0,
+       "accuracy": 0.06666666666666667,
+       "ci95_clopper_pearson": [
+        0.0016864302413527057,
+        0.31948456657830326
+       ],
+       "mean_rank": 3.4
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.4
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.4
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 2.8
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.4
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.0
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.4
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 1.0,
+      "accuracy": 0.1,
+      "ci95_clopper_pearson": [
+       0.0025285785444617804,
+       0.4450161170282012
+      ],
+      "mean_rank": 3.4,
+      "median_rank": 3.5,
+      "binom_p_one_sided": 0.8926258176000005,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 0.9353064693530647,
+       "p_one_sided_exact_all_shifts": 0.9375,
+       "mean_null_acc": 0.22435,
+       "q95_null_acc": 0.4,
+       "max_null_acc": 0.4
+      }
+     }
+    }
+   },
+   "D": {
+    "verfolgt": {
+     "n_decisions": 30,
+     "pooled_hits": 17.0,
+     "pooled_accuracy": 0.5666666666666667,
+     "ci95_clopper_pearson": [
+      0.37427345060922035,
+      0.7453924500967266
+     ],
+     "mean_rank": 1.7,
+     "median_rank": 1.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 1.047205480220141e-05,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 9.999000099990002e-05,
+      "p_one_sided_exact_all_shifts": 0.0,
+      "mean_null_acc": 0.10869666666666666,
+      "q95_null_acc": 0.2,
+      "max_null_acc": 0.26666666666666666
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 5.0,
+       "accuracy": 0.5,
+       "ci95_clopper_pearson": [
+        0.18708602844739863,
+        0.8129139715526015
+       ],
+       "mean_rank": 1.9,
+       "binom_p_one_sided": 0.03279349760000001,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 6.0,
+       "accuracy": 0.6,
+       "ci95_clopper_pearson": [
+        0.26237807660694523,
+        0.8784477418801719
+       ],
+       "mean_rank": 1.8,
+       "binom_p_one_sided": 0.006369382400000003,
+       "shift_null_p_exact": 0.0
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 6.0,
+       "accuracy": 0.6,
+       "ci95_clopper_pearson": [
+        0.26237807660694523,
+        0.8784477418801719
+       ],
+       "mean_rank": 1.4,
+       "binom_p_one_sided": 0.006369382400000003,
+       "shift_null_p_exact": 0.0
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 7.0,
+       "accuracy": 0.4666666666666667,
+       "ci95_clopper_pearson": [
+        0.21266672951930787,
+        0.7341386527226048
+       ],
+       "mean_rank": 2.066666666666667
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 10.0,
+       "accuracy": 0.6666666666666666,
+       "ci95_clopper_pearson": [
+        0.38380373254115396,
+        0.88175889663312
+       ],
+       "mean_rank": 1.3333333333333333
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 2.6
+      },
+      "UTS01_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS02_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.4
+      },
+      "UTS02_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS03_attend-F": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 4.0,
+       "accuracy": 0.8,
+       "mean_rank": 1.2
+      },
+      "UTS03_attend-M": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 1.6
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 6.0,
+      "accuracy": 0.6,
+      "ci95_clopper_pearson": [
+       0.26237807660694523,
+       0.8784477418801719
+      ],
+      "mean_rank": 1.7,
+      "median_rank": 1.0,
+      "binom_p_one_sided": 0.006369382400000003,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 9.999000099990002e-05,
+       "p_one_sided_exact_all_shifts": 0.0,
+       "mean_null_acc": 0.09990000000000002,
+       "q95_null_acc": 0.2,
+       "max_null_acc": 0.2
+      }
+     }
+    },
+    "ignoriert": {
+     "n_decisions": 30,
+     "pooled_hits": 7.0,
+     "pooled_accuracy": 0.23333333333333334,
+     "ci95_clopper_pearson": [
+      0.09933786495801966,
+      0.4228365229782065
+     ],
+     "mean_rank": 3.033333333333333,
+     "median_rank": 3.0,
+     "chance_mean_rank": 3.0,
+     "binom_p_one_sided": 0.39303008027426023,
+     "shift_null": {
+      "n_draws": 10000,
+      "n_runs_shifted_independently": 6,
+      "nonzero_shifts_per_run": 4,
+      "p_one_sided_10k": 0.35866413358664134,
+      "p_one_sided_exact_all_shifts": 0.36328125,
+      "mean_null_acc": 0.19102333333333332,
+      "q95_null_acc": 0.3333333333333333,
+      "max_null_acc": 0.43333333333333335
+     },
+     "by_person": {
+      "UTS01": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.2,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.625
+      },
+      "UTS02": {
+       "n": 10,
+       "hits": 3.0,
+       "accuracy": 0.3,
+       "ci95_clopper_pearson": [
+        0.0667395111777345,
+        0.6524528500600013
+       ],
+       "mean_rank": 2.8,
+       "binom_p_one_sided": 0.3222004736000002,
+       "shift_null_p_exact": 0.25
+      },
+      "UTS03": {
+       "n": 10,
+       "hits": 2.0,
+       "accuracy": 0.2,
+       "ci95_clopper_pearson": [
+        0.025210726326833376,
+        0.5560954623076466
+       ],
+       "mean_rank": 3.1,
+       "binom_p_one_sided": 0.6241903616000004,
+       "shift_null_p_exact": 0.5
+      }
+     },
+     "by_condition": {
+      "attend-F": {
+       "n": 15,
+       "hits": 6.0,
+       "accuracy": 0.4,
+       "ci95_clopper_pearson": [
+        0.16336432385951338,
+        0.6771302337937193
+       ],
+       "mean_rank": 2.4
+      },
+      "attend-M": {
+       "n": 15,
+       "hits": 1.0,
+       "accuracy": 0.06666666666666667,
+       "ci95_clopper_pearson": [
+        0.0016864302413527057,
+        0.31948456657830326
+       ],
+       "mean_rank": 3.6666666666666665
+      }
+     },
+     "by_run": {
+      "UTS01_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 2.0,
+       "accuracy": 0.4,
+       "mean_rank": 2.8
+      },
+      "UTS01_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 3.6
+      },
+      "UTS02_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 3.0,
+       "accuracy": 0.6,
+       "mean_rank": 1.6
+      },
+      "UTS02_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 0.0,
+       "accuracy": 0.0,
+       "mean_rank": 4.0
+      },
+      "UTS03_attend-F": {
+       "story_tested": "M",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 2.8
+      },
+      "UTS03_attend-M": {
+       "story_tested": "F",
+       "n": 5,
+       "hits": 1.0,
+       "accuracy": 0.2,
+       "mean_rank": 3.4
+      }
+     },
+     "three_listeners": {
+      "n": 10,
+      "hits": 3.0,
+      "accuracy": 0.3,
+      "ci95_clopper_pearson": [
+       0.0667395111777345,
+       0.6524528500600013
+      ],
+      "mean_rank": 2.8,
+      "median_rank": 2.5,
+      "binom_p_one_sided": 0.3222004736000002,
+      "shift_null": {
+       "n_draws": 10000,
+       "n_runs_shifted_independently": 2,
+       "nonzero_shifts_per_run": 4,
+       "p_one_sided_10k": 0.25717428257174285,
+       "p_one_sided_exact_all_shifts": 0.25,
+       "mean_null_acc": 0.17581,
+       "q95_null_acc": 0.3,
+       "max_null_acc": 0.3
+      }
+     }
+    }
+   }
+  }
+ },
+ "elapsed_minutes": 4.33
+}

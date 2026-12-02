@@ -1,0 +1,482 @@
+{
+  "experiment": "IS7_Qwen25_32B_Frontier_Scaling_And_ZeroShot_BrainAgents",
+  "smoke": false,
+  "frozen_llm": "Qwen/Qwen2.5-32B-Instruct",
+  "inject_layer": 44,
+  "total_layers": 64,
+  "hidden_size": 5120,
+  "t15_excluded_overlap_sentences": 25,
+  "clean_text_oracle_32b_64layers": {
+    "L00": {
+      "layer": 0,
+      "n_trials": 50,
+      "qa2_nocot_clean_oracle": 0.98,
+      "qa4_nocot_clean_oracle": 0.96,
+      "qa2_cot_clean_oracle": 1.0,
+      "qa4_cot_clean_oracle": 0.98
+    },
+    "L16": {
+      "layer": 16,
+      "n_trials": 50,
+      "qa2_nocot_clean_oracle": 1.0,
+      "qa4_nocot_clean_oracle": 0.94,
+      "qa2_cot_clean_oracle": 1.0,
+      "qa4_cot_clean_oracle": 0.98
+    },
+    "L32": {
+      "layer": 32,
+      "n_trials": 50,
+      "qa2_nocot_clean_oracle": 0.96,
+      "qa4_nocot_clean_oracle": 0.94,
+      "qa2_cot_clean_oracle": 1.0,
+      "qa4_cot_clean_oracle": 0.98
+    },
+    "L44": {
+      "layer": 44,
+      "n_trials": 50,
+      "qa2_nocot_clean_oracle": 0.58,
+      "qa4_nocot_clean_oracle": 0.28,
+      "qa2_cot_clean_oracle": 1.0,
+      "qa4_cot_clean_oracle": 0.94
+    },
+    "L56": {
+      "layer": 56,
+      "n_trials": 50,
+      "qa2_nocot_clean_oracle": 0.5,
+      "qa4_nocot_clean_oracle": 0.26,
+      "qa2_cot_clean_oracle": 1.0,
+      "qa4_cot_clean_oracle": 0.94
+    }
+  },
+  "Qwen25_32B_T15": {
+    "t15_imagined_50w_eval": {
+      "n_trials": 50,
+      "raw_per": {
+        "n_trials": 50,
+        "wer": 0.5285,
+        "word_accuracy": 0.4715,
+        "exact_sentence_match": 0.02,
+        "le_25pct_wer_rate": 0.08,
+        "median_trial_wer": 0.5
+      },
+      "cmudict_gloss": {
+        "n_trials": 50,
+        "wer": 0.9524,
+        "word_accuracy": 0.0476,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.0,
+        "median_trial_wer": 1.0
+      },
+      "fair_text_only": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 1.1111,
+          "word_accuracy": -0.1111,
+          "exact_sentence_match": 0.1,
+          "le_25pct_wer_rate": 0.16,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.6,
+          "acc_4way": 0.38,
+          "mean_margin_nats": 2.0275,
+          "perm_p": 0.002
+        }
+      },
+      "nocot": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 0.8201,
+          "word_accuracy": 0.1799,
+          "exact_sentence_match": 0.02,
+          "le_25pct_wer_rate": 0.1,
+          "median_trial_wer": 0.75
+        },
+        "qa": {
+          "acc_2choice": 0.52,
+          "acc_4way": 0.2,
+          "mean_margin_nats": -0.0712,
+          "perm_p": 0.61248
+        }
+      },
+      "e2e": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 0.8624,
+          "word_accuracy": 0.1376,
+          "exact_sentence_match": 0.02,
+          "le_25pct_wer_rate": 0.08,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.7,
+          "acc_4way": 0.28,
+          "mean_margin_nats": 1.3462,
+          "perm_p": 0.0048
+        }
+      },
+      "full_cot": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 0.5926,
+          "word_accuracy": 0.4074,
+          "exact_sentence_match": 0.2,
+          "le_25pct_wer_rate": 0.3,
+          "median_trial_wer": 0.5
+        },
+        "qa": {
+          "acc_2choice": 0.74,
+          "acc_4way": 0.54,
+          "mean_margin_nats": 3.1263,
+          "perm_p": 0.0002
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 50,
+          "wer": 1.127,
+          "word_accuracy": -0.127,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.52,
+          "acc_4way": 0.3,
+          "mean_margin_nats": 0.3113,
+          "perm_p": 0.27934
+        }
+      },
+      "zero_shot_32b_agents": {
+        "n_trials": 50,
+        "tool_calling_5way": {
+          "nocot_acc": 0.1,
+          "brain_cot_acc": 0.62,
+          "shuffled_null_acc": 0.36,
+          "nocot_valid_json_rate": 0.88,
+          "brain_cot_valid_json_rate": 0.98
+        },
+        "urgency_triage_3way": {
+          "nocot_acc": 0.5,
+          "brain_cot_acc": 0.58,
+          "shuffled_null_acc": 0.36
+        }
+      }
+    },
+    "t15_imagined_125k_eval_dec15": {
+      "n_trials": 15,
+      "raw_per": {
+        "n_trials": 15,
+        "wer": 0.6,
+        "word_accuracy": 0.4,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.0,
+        "median_trial_wer": 0.5714
+      },
+      "cmudict_gloss": {
+        "n_trials": 15,
+        "wer": 0.898,
+        "word_accuracy": 0.102,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.0,
+        "median_trial_wer": 1.0
+      },
+      "fair_text_only": {
+        "wer": {
+          "n_trials": 15,
+          "wer": 0.9694,
+          "word_accuracy": 0.0306,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0667,
+          "median_trial_wer": 0.8571
+        },
+        "qa": {
+          "acc_2choice": 0.6667,
+          "acc_4way": 0.3333,
+          "mean_margin_nats": 1.4375,
+          "perm_p": 0.09418
+        }
+      },
+      "nocot": {
+        "wer": {
+          "n_trials": 15,
+          "wer": 1.0204,
+          "word_accuracy": -0.0204,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 0.8889
+        },
+        "qa": {
+          "acc_2choice": 0.4667,
+          "acc_4way": 0.3333,
+          "mean_margin_nats": -0.3583,
+          "perm_p": 0.80564
+        }
+      },
+      "e2e": {
+        "wer": {
+          "n_trials": 15,
+          "wer": 0.949,
+          "word_accuracy": 0.051,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.6667,
+          "acc_4way": 0.2667,
+          "mean_margin_nats": 0.5667,
+          "perm_p": 0.19916
+        }
+      },
+      "full_cot": {
+        "wer": {
+          "n_trials": 15,
+          "wer": 0.9082,
+          "word_accuracy": 0.0918,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 0.9
+        },
+        "qa": {
+          "acc_2choice": 0.4,
+          "acc_4way": 0.2,
+          "mean_margin_nats": -1.075,
+          "perm_p": 0.92162
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 15,
+          "wer": 1.1837,
+          "word_accuracy": -0.1837,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.4,
+          "acc_4way": 0.2667,
+          "mean_margin_nats": -0.1583,
+          "perm_p": 0.59628
+        }
+      }
+    },
+    "t15_imagined_125k_eval_jan05": {
+      "n_trials": 40,
+      "raw_per": {
+        "n_trials": 40,
+        "wer": 0.7328,
+        "word_accuracy": 0.2672,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.0,
+        "median_trial_wer": 0.75
+      },
+      "cmudict_gloss": {
+        "n_trials": 40,
+        "wer": 0.9681,
+        "word_accuracy": 0.0319,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.0,
+        "median_trial_wer": 1.0
+      },
+      "fair_text_only": {
+        "wer": {
+          "n_trials": 40,
+          "wer": 1.2789,
+          "word_accuracy": -0.2789,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.4,
+          "acc_4way": 0.25,
+          "mean_margin_nats": -0.4078,
+          "perm_p": 0.72845
+        }
+      },
+      "nocot": {
+        "wer": {
+          "n_trials": 40,
+          "wer": 1.1036,
+          "word_accuracy": -0.1036,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.45,
+          "acc_4way": 0.2,
+          "mean_margin_nats": 0.0781,
+          "perm_p": 0.38072
+        }
+      },
+      "e2e": {
+        "wer": {
+          "n_trials": 40,
+          "wer": 1.0598,
+          "word_accuracy": -0.0598,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.525,
+          "acc_4way": 0.325,
+          "mean_margin_nats": 0.15,
+          "perm_p": 0.35013
+        }
+      },
+      "full_cot": {
+        "wer": {
+          "n_trials": 40,
+          "wer": 0.9402,
+          "word_accuracy": 0.0598,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.025,
+          "median_trial_wer": 0.9091
+        },
+        "qa": {
+          "acc_2choice": 0.575,
+          "acc_4way": 0.275,
+          "mean_margin_nats": 0.3461,
+          "perm_p": 0.20236
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 40,
+          "wer": 1.1275,
+          "word_accuracy": -0.1275,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.4,
+          "acc_4way": 0.225,
+          "mean_margin_nats": -0.4758,
+          "perm_p": 0.86923
+        }
+      }
+    }
+  },
+  "Qwen25_32B_T12": {
+    "t12_imagined_50w_eval": {
+      "n_trials": 100,
+      "raw_per": {
+        "n_trials": 100,
+        "wer": 0.5675,
+        "word_accuracy": 0.4325,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.06,
+        "median_trial_wer": 0.5714
+      },
+      "cmudict_gloss": {
+        "n_trials": 100,
+        "wer": 0.9779,
+        "word_accuracy": 0.0221,
+        "exact_sentence_match": 0.0,
+        "le_25pct_wer_rate": 0.0,
+        "median_trial_wer": 1.0
+      },
+      "fair_text_only": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 1.1278,
+          "word_accuracy": -0.1278,
+          "exact_sentence_match": 0.02,
+          "le_25pct_wer_rate": 0.07,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.65,
+          "acc_4way": 0.29,
+          "mean_margin_nats": 1.4269,
+          "perm_p": 0.0028
+        }
+      },
+      "nocot": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 0.86,
+          "word_accuracy": 0.14,
+          "exact_sentence_match": 0.01,
+          "le_25pct_wer_rate": 0.03,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.51,
+          "acc_4way": 0.21,
+          "mean_margin_nats": -0.0313,
+          "perm_p": 0.55329
+        }
+      },
+      "e2e": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 0.8133,
+          "word_accuracy": 0.1867,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.03,
+          "median_trial_wer": 0.8333
+        },
+        "qa": {
+          "acc_2choice": 0.64,
+          "acc_4way": 0.4,
+          "mean_margin_nats": 1.2181,
+          "perm_p": 0.0006
+        }
+      },
+      "full_cot": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 0.6536,
+          "word_accuracy": 0.3464,
+          "exact_sentence_match": 0.16,
+          "le_25pct_wer_rate": 0.25,
+          "median_trial_wer": 0.75
+        },
+        "qa": {
+          "acc_2choice": 0.73,
+          "acc_4way": 0.52,
+          "mean_margin_nats": 2.5975,
+          "perm_p": 0.0002
+        }
+      },
+      "null": {
+        "wer": {
+          "n_trials": 100,
+          "wer": 1.1646,
+          "word_accuracy": -0.1646,
+          "exact_sentence_match": 0.0,
+          "le_25pct_wer_rate": 0.0,
+          "median_trial_wer": 1.0
+        },
+        "qa": {
+          "acc_2choice": 0.51,
+          "acc_4way": 0.14,
+          "mean_margin_nats": -0.2356,
+          "perm_p": 0.76225
+        }
+      },
+      "zero_shot_32b_agents": {
+        "n_trials": 100,
+        "tool_calling_5way": {
+          "nocot_acc": 0.23,
+          "brain_cot_acc": 0.36,
+          "shuffled_null_acc": 0.26,
+          "nocot_valid_json_rate": 0.97,
+          "brain_cot_valid_json_rate": 0.9
+        },
+        "urgency_triage_3way": {
+          "nocot_acc": 0.22,
+          "brain_cot_acc": 0.49,
+          "shuffled_null_acc": 0.4
+        }
+      }
+    }
+  },
+  "elapsed_minutes": 36.45
+}

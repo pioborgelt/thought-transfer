@@ -1,0 +1,8 @@
+weights/
+data/
+out*/
+__pycache__/
+*.pt
+*.pth
+*.mat
+.venv/
