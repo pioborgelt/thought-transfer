@@ -1,4 +1,5 @@
 torch>=2.15
+torchvision>=0.29
 transformers==4.48.3
 accelerate
 h5py
