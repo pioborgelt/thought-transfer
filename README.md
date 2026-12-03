@@ -1,53 +1,60 @@
 # thought-transfer
 
-Code, per-recording results and trained weights for [Transferring human thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/).
+Code, results and weights for [Transferring human thoughts into Qwen](https://ruxytrace.com/research/thought-transfer/).
 
-This injects intracranial inner-speech recordings into layer 18 of a frozen Qwen2.5-7B-Instruct through a small trained adapter (~49M parameters). At eval time the prompt has no sentence or phoneme tokens. The model writes the decoded thought into a thinking block and then answers a 4-way meaning question.
+A small adapter (about 49M parameters) maps brain recordings of silent speech into layer 18 of Qwen2.5-7B-Instruct. Qwen stays frozen, no LoRA. On 100 test recordings it writes 21 sentences back word for word.
 
 ## How it works
 
-Qwen2.5-7B-Instruct stays completely frozen (requires_grad=False, no LoRA). Only the encoder (NeuralBackboneV5) and cross-attention projector (LayerProjectorV5) in is5_core.py are trained on Kunz et al.'s public T12 recordings (50-word vocabulary; open-vocabulary 125k splits do not work).
+The adapter is in is5_core.py and has two parts.
 
-Layers 0 through 17 never see brain data and only see learned placeholder slots. A PyTorch forward pre-hook on model.layers[18] overwrites those 40 slots with the projected brain vectors during prefill, right before the literal prompt:
+The encoder (NeuralBackboneV5) is a 5-layer bidirectional GRU. It is first trained alone to predict phonemes from the recordings with a CTC loss (80 epochs).
+
+The projector (LayerProjectorV5) uses cross-attention to turn the encoder output, including its phoneme predictions, into 40 vectors. Encoder and projector are then trained together through the frozen Qwen with the normal next-token loss on the text Qwen should write (22 epochs).
+
+The prompt has 40 placeholder slots followed by:
 
 ```text
 \n<think>\nNeural phonemes:
 ```
 
-During generation the hook stays off so the injected state lives in the KV cache from layer 18 upward.
+A forward pre-hook on model.layers[18] overwrites the slots with the 40 vectors. Qwen then writes the phonemes and the sentence into the thinking block. The prompt never contains words or phonemes from the sentence.
 
-results/is5_all_trials.json keeps all comparison arms from the post. Every headline number uses the brain-only e2e_cot arm, never the hybrid phoneme-lattice arm.
+The passphrase lock is a small classifier head on the encoder. Below a score of 0.5 nothing is decoded.
 
-## Released weights
+## Numbers
 
-Trained T12 -> Qwen2.5-7B adapter checkpoints are hosted on Hugging Face at [Pioborgelt/thought-transfer](https://huggingface.co/Pioborgelt/thought-transfer) in fp32 (~188 MB) and bf16 (~94 MB). Cold-loaded against Kunz's held-out T12 recordings, fp32 gets 20/100 exact, 60/100 4-way QA, 0/33 private leaks and 40/47 unlocked (bf16: 59/100 QA).
+Person T12, 100 test recordings, 50-word vocabulary. Guessing gives 25 on the meaning question.
 
-## Reproduce
+| | Blog post | Released weights |
+|---|---|---|
+| Word for word | 21 | 20 |
+| Right meaning, with thinking block | 62 | 60 |
+| Right meaning, asked right away | 25 | 25 |
+| Right meaning, swapped recording | 15 | 13 |
+| Lock: private recordings let through | 0 of 33 | 0 of 33 |
+| Lock: unlocked with passphrase | 35 of 47 | 40 of 47 |
 
-Needs Python 3.10+ and a ~24 GB GPU (torch>=2.15, transformers==4.48.3; older torch 2.4.1 under-converged Stage 2).
+The columns are two training runs of the same code. What Qwen wrote for every single recording is in results/.
+
+It does not work on the study's 125,000-word recordings, and person T15 is much weaker than T12.
+
+## Run it
+
+Python 3.10+, a GPU with about 24 GB.
 
 ```bash
 pip install -r requirements.txt
-python recount.py
+python recount.py                                  # recount all numbers, CPU, under a second
+python eval.py --data-dir ./data/kunz2025          # test the released weights
+python train_t12.py --data-dir ./data/kunz2025 --out-dir ./out_t12   # train from scratch, ~35 min on an A100
+python depth_oracle.py --model Qwen/Qwen2.5-7B-Instruct              # depth test without brain data
 ```
 
-recount.py verifies all numbers from the post and the released weights on CPU in under a second.
-
-```bash
-python eval.py --data-dir ./data/kunz2025
-```
-
-eval.py downloads the fp32 checkpoint from Hugging Face automatically (use --bf16 for the smaller file or --checkpoint PATH for a local one). If you already have Kunz's .mat files from Dryad (10.5061/dryad.gf1vhhn1j), drop them anywhere inside --data-dir to run offline; otherwise eval.py and train_t12.py fetch just the needed T12 files from the public Hugging Face mirror (raei/Kunz-2025-InnerSpeechMotorCortexImplicationsSpeechNeuroprostheses).
-
-```bash
-python depth_oracle.py --model Qwen/Qwen2.5-7B-Instruct
-python train_t12.py --data-dir ./data/kunz2025 --out-dir ./out_t12
-```
-
-depth_oracle.py runs the brain-free depth/CoT sweep without downloading recordings. train_t12.py trains the T12 adapter from scratch (~35 min on an A100).
+eval.py downloads the weights from [Hugging Face](https://huggingface.co/Pioborgelt/thought-transfer) and the recordings it needs. Use --bf16 for the smaller weights file.
 
 ## Data and license
 
-MIT licensed. Brain recordings are not redistributed here and come from public CC0 deposits: Kunz et al. (Cell 2025, 10.5061/dryad.gf1vhhn1j), Card et al. (NEJM 2024, 10.5061/dryad.dncjsxm85), Zada et al. (OpenNeuro ds005574) and Tang et al. (OpenNeuro ds003020, ds004510).
+MIT. The recordings are not in this repository. They are public (CC0): Kunz et al., Cell 2025 ([Dryad](https://doi.org/10.5061/dryad.gf1vhhn1j)), Card et al., NEJM 2024 ([Dryad](https://doi.org/10.5061/dryad.dncjsxm85)), Tang et al., Nature Neuroscience 2023 (OpenNeuro ds003020, ds004510).
 
 [Pio Borgelt](mailto:pio@ruxytrace.com) / [RuxyTrace](https://ruxytrace.com/)
