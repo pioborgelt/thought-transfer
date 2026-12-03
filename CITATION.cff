@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+title: Transferring human thoughts into Qwen
+message: If you use this code, results, or trained weights, please cite it using this metadata.
+type: software
+authors:
+  - family-names: Borgelt
+    given-names: Pio
+    email: pio@ruxytrace.com
+date-released: 2026-12-03
+license: MIT
+repository-code: https://github.com/pioborgelt/thought-transfer
+url: https://ruxytrace.com/research/thought-transfer/
