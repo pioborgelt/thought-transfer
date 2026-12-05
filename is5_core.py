@@ -884,9 +884,14 @@ def train_and_eval_on_frozen_llm(llm_tag: str, subj_name: str, backbone_base: Ne
     with torch.no_grad():
         enc_c = tok(calib_sents, padding=True, return_tensors="pt").to(dev)
         out_c = lm.model(input_ids=enc_c["input_ids"], attention_mask=enc_c["attention_mask"], output_hidden_states=True)
-        hl_c = out_c.hidden_states[inject_layer + 1].float()
-        l_mu = hl_c.mean(dim=(0, 1)).to(dev)
-        l_sd = hl_c.std(dim=(0, 1)).clamp_min(1e-3).to(dev)
+        # hidden_states[L] is the input to layer L, where the pre-hook writes the slots.
+        # Leave out position 0 (attention sink, huge values in a few dims) and right padding.
+        keep = enc_c["attention_mask"].bool()
+        keep[:, 0] = False
+        hl_c = out_c.hidden_states[inject_layer].float()[keep]  # [n_tokens, D]
+        assert hl_c.shape[0] > 1, "calibration needs at least two non-padding tokens after position 0"
+        l_mu = hl_c.mean(dim=0).to(dev)
+        l_sd = hl_c.std(dim=0).clamp_min(1e-3).to(dev)
 
     proj = LayerProjectorV5(backbone.d_lat, D_HID, EMB_STD, l_mu, l_sd, k_tok=k_tok).to(dev)
 
