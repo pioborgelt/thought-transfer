@@ -273,7 +273,7 @@ def main():
         N = len(ev_trials)
         foil_offset = max(1, N // 2)
         xs_src = (
-            [ev_trials[(i + foil_offset) % N]["X"] for i in range(N)]
+            [ev_trials[j]["X"] for j in core.swap_recording_order(N)]
             if (shuffled_null and N > 2)
             else [t["X"] for t in ev_trials]
         )

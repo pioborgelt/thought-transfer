@@ -549,6 +549,28 @@ def get_opt_token_ids(tok):
     return out
 
 
+def swap_recording_order(N: int, seed: int = 20261203) -> list:
+    """Recording index for each trial of the shuffled-brain null arm.
+
+    The 4-way QA offers the gists of trials i + max(1, N // 2), i + max(2, N // 3) and
+    i + max(3, 2N // 3) as foils for trial i. If the swapped recording came from one of those
+    trials, as the fixed shift by N // 2 always did, a working decoder picks that foil and the
+    null falls below chance. This returns a seeded permutation with no fixed point and no source
+    at a foil offset. If every shift is a foil offset (N = 3), it logs this and shifts by 1.
+    """
+    banned = {0, max(1, N // 2) % N, max(2, N // 3) % N, max(3, (2 * N) // 3) % N}
+    free = [o for o in range(1, N) if o not in banned]
+    if not free:
+        log(f"[swap null] N={N}: every shift lands on a foil, using shift 1 (null is biased)")
+        return [(i + 1) % N for i in range(N)]
+    rng = np.random.default_rng(seed)
+    for _ in range(10000):
+        perm = rng.permutation(N)
+        if all((int(perm[i]) - i) % N not in banned for i in range(N)):
+            return [int(j) for j in perm]
+    return [(i + free[0]) % N for i in range(N)]
+
+
 @torch.no_grad()
 def pregenerate_semantic_qa_intents(eval_sets: dict, lm, tok):
     unique_sents = sorted(list({t["clean_text"] for ev in eval_sets.values() for t in ev}))
@@ -1089,7 +1111,7 @@ def train_and_eval_on_frozen_llm(llm_tag: str, subj_name: str, backbone_base: Ne
         """arm_name in ('nocot', 'e2e_cot', 'text_lattice_only', 'lattice_cot')."""
         N = len(ev_trials)
         foil_offset = max(1, N // 2)
-        xs_src = [ev_trials[(i + foil_offset) % N]["X"] for i in range(N)] if (shuffled_null and N > 2) else [t["X"] for t in ev_trials]
+        xs_src = [ev_trials[j]["X"] for j in swap_recording_order(N)] if (shuffled_null and N > 2) else [t["X"] for t in ev_trials]
         use_l18_hook = (arm_name != "text_lattice_only")
 
         hyps, top_ph_all, lat_all, gl_all, qa2_m, qa4_c, p_kw_all = [], [], [], [], [], [], []
